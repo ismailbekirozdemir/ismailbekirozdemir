@@ -74,12 +74,3 @@ Building low-level tools in **Rust & C**, offline-first mobile apps in **Kotlin 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
-### GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ismailbekirozdemir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ismailbekirozdemir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
-
-</div>
