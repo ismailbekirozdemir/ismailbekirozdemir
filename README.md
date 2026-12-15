@@ -2,7 +2,7 @@
 
 # Hi there, I'm İsmail Bekir Özdemir 👋
 
-**Engineering Student @ Karabük University · Systems, Android & Full-Stack Builder**
+**Engineering Student @ Karabük University · Systems, Android & Backend Builder**
 
 Building low-level tools in **Rust & C**, offline-first mobile apps in **Kotlin & Jetpack Compose**, full-stack web products in **TypeScript & React**, and embedded experiments on **Arduino**.
 
