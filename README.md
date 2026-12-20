@@ -14,9 +14,7 @@ Building low-level tools in **Rust & C**, offline-first mobile apps in **Kotlin 
 ---
 
 ### About Me
-
-- 🔭 Currently building **`Not-Alarm`** (local-first Android productivity suite), **`Ram-okuyucu`** (zero-dependency Windows live RAM inspector in Rust), and **`Yazilim-insasi`** (async Rust/Axum hotel backend).
-- ⚙️ Interested in **systems programming**, **clean local-first architectures**, **full-stack TypeScript apps**, and **embedded hardware**.
+- ⚙️ Interested in **systems programming**, **clean local-first architectures**, and **embedded hardware**.
 - 🌱 Always iterating across stacks — e.g. evolving my Hotel Automation system from Python (`PyQt6`) → Java (`JavaFX 21`) → Rust (`Axum + SQLx`).
 
 ---
@@ -40,19 +38,5 @@ Building low-level tools in **Rust & C**, offline-first mobile apps in **Kotlin 
 - **[Java-OOP-ogrenme-cabalari-](https://github.com/ismailbekirozdemir/Java-OOP-ogrenme-cabalari-)** — Java OOP exercises, Swing GUI experiments, and the `MaceraOyunu` console RPG.
 
 </details>
-
----
-
-### Tech Stack
-
-**Frameworks & Platforms**
-
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge)
-![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=platformio&logoColor=white)
 
 ---
